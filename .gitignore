@@ -17,3 +17,4 @@ assets/charts/*
 *.mtr
 *.eio
 *.bnd
+output/
