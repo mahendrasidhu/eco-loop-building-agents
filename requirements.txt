@@ -1,0 +1,6 @@
+pandas>=2.0.0
+streamlit>=1.32.0
+matplotlib>=3.8.0
+# pyenergyplus is NOT pip-installable — it ships inside your EnergyPlus
+# install directory. Add ENERGYPLUS_INSTALL_PATH to your environment
+# (see src/config.py) so `from pyenergyplus.api import EnergyPlusAPI` works.
